@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Thomas Coleman 👋
 
-<!--
-**colemanivthomas2010-git/colemanivthomas2010-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a student exploring software development through GitHub Education and hands-on projects. I enjoy learning new technologies and turning ideas into practical tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning: Git, GitHub, and software development fundamentals
+- 🎯 Goal: Build useful projects and continue growing as a developer
+- 🤝 Interested in: Student communities, open source, and collaborative learning
+- ⚡ Fun fact: Every project is a chance to learn something new
+
+## Featured Project
+
+- [Repository-TColeman](https://github.com/colemanivthomas2010-git/Repository-TColeman) - My first GitHub repository
+
+## Skills I'm Building
+
+- Git and GitHub
+- HTML
+- CSS
+- JavaScript
+- Problem solving
+
+## GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=colemanivthomas2010-git&show_icons=true&theme=default)
+
+## Connect
+
+- GitHub: [@colemanivthomas2010-git](https://github.com/colemanivthomas2010-git)
